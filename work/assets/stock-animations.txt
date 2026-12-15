@@ -1,0 +1,591 @@
+=== work/assets/CPPFPS/Content/Weapon/BaseWeaponBP
+Default__BaseWeaponBP_C.AnimSetClass [-52]
+CUE4Parse.UE4.Objects.UObject.FPackageIndex
+Index -52
+Owner work/assets/CPPFPS/Content/Weapon/BaseWeaponBP
+ResolvedObject 
+ResolvedObjectNoCache 
+IsNull False
+IsExport False
+IsImport True
+Name None
+Default__BaseWeaponBP_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Reload = StructProperty[1]
+  FPP_Character=-15:amt_pistol_mk23_reload FPP_Weapon=-11:amt_weapon_mk23_reload TPP_Character=0: TPP_Weapon=0:
+Fire = StructProperty[2]
+  FPP_Character=-13:amt_pistol_mk23_fire_01 FPP_Weapon=-10:amt_weapon_mk23_recoil TPP_Character=0: TPP_Weapon=0:
+  FPP_Character=-14:amt_pistol_mk23_fire_02 FPP_Weapon=-10:amt_weapon_mk23_recoil TPP_Character=0: TPP_Weapon=0:
+Equip = StructProperty[1]
+  FPP_Character=-12:amt_pistol_mk23_equip FPP_Weapon=0: TPP_Character=-3:EquipGenericMontage TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=-5:UnEquipGenericMontage TPP_Weapon=0:
+Melee = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=-17:a_player_melee_tpp TPP_Weapon=0:
+Melee_Impact = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=-16:a_player_melee_hit_tpp TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=-6:merc_throw_Montage TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/AirSupport/BP_Proto_AirStrikeGun
+=== work/assets/CPPFPS/Content/Weapon/AssaultRifle/BP_AssaultRifle
+Default__BP_AssaultRifle_C.AnimSetClass [-48]
+CUE4Parse.UE4.Objects.UObject.FPackageIndex
+Index -48
+Owner work/assets/CPPFPS/Content/Weapon/AssaultRifle/BP_AssaultRifle
+ResolvedObject 
+ResolvedObjectNoCache 
+IsNull False
+IsExport False
+IsImport True
+Name None
+Default__BP_AssaultRifle_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Idle = -29
+Pose_Additive = -30
+Pose_Inheritance = -29
+Sprint = -31
+Reload = StructProperty[1]
+  FPP_Character=-17:amt_rifle_vhs_reload FPP_Weapon=-25:amt_vhs_weapon_reload TPP_Character=-8:a_soldier_vhs_reload_empty_Montage TPP_Weapon=-9:a_wpn_soldier_vhs_reload_empty_Montage
+Reload_Empty = StructProperty[1]
+  FPP_Character=-18:amt_rifle_vhs_reload_empty FPP_Weapon=-26:amt_vhs_weapon_reload_empty TPP_Character=-8:a_soldier_vhs_reload_empty_Montage TPP_Weapon=-9:a_wpn_soldier_vhs_reload_empty_Montage
+Reload_Hostage = StructProperty[1]
+  FPP_Character=-21:amt_vhs_reload_hostage FPP_Weapon=-23:a_wpn_vhs_hostage_reload_Montage TPP_Character=0: TPP_Weapon=0:
+Reload_Hostage_Empty = StructProperty[1]
+  FPP_Character=-21:amt_vhs_reload_hostage FPP_Weapon=-23:a_wpn_vhs_hostage_reload_Montage TPP_Character=0: TPP_Weapon=0:
+Fire = StructProperty[2]
+  FPP_Character=-14:amt_rifle_vhs_fire FPP_Weapon=-24:a_wpn_vhs_recoil_still_Montage TPP_Character=-6:a_soldier_vhs_recoil_01_Montage TPP_Weapon=-24:a_wpn_vhs_recoil_still_Montage
+  FPP_Character=-14:amt_rifle_vhs_fire FPP_Weapon=-24:a_wpn_vhs_recoil_still_Montage TPP_Character=-7:a_soldier_vhs_recoil_02_Montage TPP_Weapon=-24:a_wpn_vhs_recoil_still_Montage
+Equip = StructProperty[1]
+  FPP_Character=-12:amt_rifle_vhs_equip FPP_Weapon=0: TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Equip_Hostage = StructProperty[1]
+  FPP_Character=-13:amt_rifle_vhs_equip_dualwield FPP_Weapon=0: TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=-22:amt_vhs_unequip FPP_Weapon=0: TPP_Character=-5:a_soldier_unequip_secondary_Montage TPP_Weapon=0:
+Melee = StructProperty[1]
+  FPP_Character=-16:amt_rifle_vhs_melee FPP_Weapon=0: TPP_Character=-28:a_player_melee_tpp TPP_Weapon=0:
+Melee_Impact = StructProperty[1]
+  FPP_Character=-20:amt_vhs_melee_hit FPP_Weapon=0: TPP_Character=-27:a_player_melee_hit_tpp TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=-15:amt_rifle_vhs_grenade_inherited FPP_Weapon=0: TPP_Character=-3:merc_throw_Montage TPP_Weapon=0:
+Throw_Hostage = StructProperty[1]
+  FPP_Character=-10:amt_hostage_throw_vhs FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Vault = StructProperty[2]
+  FPP_Character=-19:amt_rifle_vhs_vault FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+  FPP_Character=-11:amt_rifle_vhs_dropkick FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/AutoRifle/BP_AutoRifle
+Default__BP_AutoRifle_C.AnimSetClass [-55]
+CUE4Parse.UE4.Objects.UObject.FPackageIndex
+Index -55
+Owner work/assets/CPPFPS/Content/Weapon/AutoRifle/BP_AutoRifle
+ResolvedObject 
+ResolvedObjectNoCache 
+IsNull False
+IsExport False
+IsImport True
+Name None
+Default__BP_AutoRifle_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Idle = -35
+Pose_Additive = -36
+Pose_Inheritance = -33
+Sprint = -34
+Reload = StructProperty[1]
+  FPP_Character=-21:a_mg_reload_regular_Montage FPP_Weapon=-30:a_wpn_soldier_mg_reload_regular_Montage TPP_Character=-24:a_soldier_mg_reload_Montage TPP_Weapon=-29:a_wpn_soldier_mg_reload_Montage
+Reload_Empty = StructProperty[1]
+  FPP_Character=-20:a_mg_reload_Montage FPP_Weapon=-28:a_wpn_mg_reload_Montage TPP_Character=-24:a_soldier_mg_reload_Montage TPP_Weapon=-29:a_wpn_soldier_mg_reload_Montage
+Reload_Hostage = StructProperty[1]
+  FPP_Character=-19:a_mg_reload_hostage_Montage FPP_Weapon=-27:a_wpn_mg_reload_hostage_Montage TPP_Character=-24:a_soldier_mg_reload_Montage TPP_Weapon=-29:a_wpn_soldier_mg_reload_Montage
+Reload_Hostage_Empty = StructProperty[1]
+  FPP_Character=-19:a_mg_reload_hostage_Montage FPP_Weapon=-27:a_wpn_mg_reload_hostage_Montage TPP_Character=-24:a_soldier_mg_reload_Montage TPP_Weapon=-29:a_wpn_soldier_mg_reload_Montage
+Fire = StructProperty[1]
+  FPP_Character=-18:a_mg_recoil_Montage FPP_Weapon=-26:a_wpn_mg_recoil_Montage TPP_Character=-6:a_soldier_vhs_recoil_01_Montage TPP_Weapon=-12:a_wpn_vhs_recoil_still_Montage
+Equip = StructProperty[1]
+  FPP_Character=-14:a_mg_equip_Montage FPP_Weapon=-25:a_wpn_mg_equip_Montage TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Equip_Hostage = StructProperty[1]
+  FPP_Character=-13:a_mg_equip_hostage_Montage FPP_Weapon=0: TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=-22:a_mg_unequip_Montage FPP_Weapon=0: TPP_Character=-5:a_soldier_unequip_secondary_Montage TPP_Weapon=0:
+Melee = StructProperty[1]
+  FPP_Character=-17:a_mg_melee_Montage FPP_Weapon=0: TPP_Character=-32:a_player_melee_tpp TPP_Weapon=0:
+Melee_Impact = StructProperty[1]
+  FPP_Character=-16:a_mg_melee_hit_Montage FPP_Weapon=0: TPP_Character=-31:a_player_melee_hit_tpp TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=-15:a_mg_grenade_Montage FPP_Weapon=0: TPP_Character=-3:merc_throw_Montage TPP_Weapon=0:
+Throw_Hostage = StructProperty[1]
+  FPP_Character=-7:amt_hostage_throw_mg FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Vault = StructProperty[2]
+  FPP_Character=-23:a_mg_vault_Montage FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+  FPP_Character=-8:amt_rifle_vhs_dropkick FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/Crossbow/BP_Crossbow
+Default__BP_Crossbow_C.AnimSetClass [-107]
+CUE4Parse.UE4.Objects.UObject.FPackageIndex
+Index -107
+Owner work/assets/CPPFPS/Content/Weapon/Crossbow/BP_Crossbow
+ResolvedObject 
+ResolvedObjectNoCache 
+IsNull False
+IsExport False
+IsImport True
+Name None
+Default__BP_Crossbow_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Idle = -23
+Pose_Additive = -24
+Pose_Inheritance = -21
+Sprint = -22
+Reload = StructProperty[1]
+  FPP_Character=-16:a_crossbow_reload_Montage FPP_Weapon=-18:a_wpn_crossbow_reload_Montage TPP_Character=-3:a_soldier_crossbow_reload_Montage TPP_Weapon=-4:a_wpn_soldier_crossbow_reload_Montage
+Reload_Empty = StructProperty[1]
+  FPP_Character=-16:a_crossbow_reload_Montage FPP_Weapon=-18:a_wpn_crossbow_reload_Montage TPP_Character=-3:a_soldier_crossbow_reload_Montage TPP_Weapon=-4:a_wpn_soldier_crossbow_reload_Montage
+Reload_Hostage = StructProperty[2]
+  FPP_Character=-15:a_crossbow_reload_hostage_Montage FPP_Weapon=-17:a_wpn_crossbow_reload_hostage_Montage TPP_Character=0: TPP_Weapon=0:
+  FPP_Character=-14:a_crossbow_reload_hostage_02_Montage FPP_Weapon=-17:a_wpn_crossbow_reload_hostage_Montage TPP_Character=0: TPP_Weapon=0:
+Fire = StructProperty[1]
+  FPP_Character=-13:a_crossbow_recoil_charged_01_Montage FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Equip = StructProperty[1]
+  FPP_Character=-9:amt_vhs_equip_inherited FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=-10:amt_vhs_unequip_inherited FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Melee = StructProperty[1]
+  FPP_Character=-12:a_crossbow_melee_Montage FPP_Weapon=0: TPP_Character=-20:a_player_melee_tpp TPP_Weapon=0:
+Melee_Impact = StructProperty[1]
+  FPP_Character=-11:a_crossbow_melee_hit_Montage FPP_Weapon=0: TPP_Character=-19:a_player_melee_hit_tpp TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=-7:amt_rifle_vhs_grenade FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Throw_Hostage = StructProperty[1]
+  FPP_Character=-5:amt_hostage_throw_vhs FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Vault = StructProperty[2]
+  FPP_Character=-8:amt_rifle_vhs_vault FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+  FPP_Character=-6:amt_rifle_vhs_dropkick FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/DMR/BP_DMR
+Default__BP_DMR_C.AnimSetClass [-59]
+CUE4Parse.UE4.Objects.UObject.FPackageIndex
+Index -59
+Owner work/assets/CPPFPS/Content/Weapon/DMR/BP_DMR
+ResolvedObject 
+ResolvedObjectNoCache 
+IsNull False
+IsExport False
+IsImport True
+Name None
+Default__BP_DMR_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Idle = -31
+Pose_Additive = -32
+Pose_Inheritance = -30
+Sprint = -33
+Reload = StructProperty[1]
+  FPP_Character=-21:amt_dmr_reload FPP_Weapon=-26:a_wpn_dmr_reload_Montage TPP_Character=-7:a_soldier_vhs_reload_empty_Montage TPP_Weapon=-27:a_wpn_dmr_tpp_reload_Montage
+Reload_Empty = StructProperty[1]
+  FPP_Character=-22:amt_dmr_reload_empty FPP_Weapon=-25:a_wpn_dmr_reload_empty_Montage TPP_Character=-7:a_soldier_vhs_reload_empty_Montage TPP_Weapon=-27:a_wpn_dmr_tpp_reload_Montage
+Reload_Hostage = StructProperty[1]
+  FPP_Character=-16:a_dmr_hostage_reload_Montage FPP_Weapon=-23:a_wpn_dmr_hostage_reload_Montage TPP_Character=0: TPP_Weapon=0:
+Reload_Hostage_Empty = StructProperty[1]
+  FPP_Character=-16:a_dmr_hostage_reload_Montage FPP_Weapon=-23:a_wpn_dmr_hostage_reload_Montage TPP_Character=0: TPP_Weapon=0:
+Fire = StructProperty[1]
+  FPP_Character=-20:amt_dmr_recoil FPP_Weapon=-24:a_wpn_dmr_recoil_Montage TPP_Character=-3:Fire_Rifle_montage TPP_Weapon=0:
+Equip = StructProperty[1]
+  FPP_Character=-15:a_dmr_equip_Montage FPP_Weapon=0: TPP_Character=-5:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Equip_Hostage = StructProperty[1]
+  FPP_Character=-10:amt_rifle_vhs_equip_dualwield_inherited FPP_Weapon=0: TPP_Character=-5:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=-19:a_dmr_unequip_Montage FPP_Weapon=0: TPP_Character=-6:a_soldier_unequip_secondary_Montage TPP_Weapon=0:
+Melee = StructProperty[1]
+  FPP_Character=-18:a_dmr_melee_Montage FPP_Weapon=0: TPP_Character=-29:a_player_melee_tpp TPP_Weapon=0:
+Melee_Impact = StructProperty[1]
+  FPP_Character=-17:a_dmr_melee_hit_Montage FPP_Weapon=0: TPP_Character=-28:a_player_melee_hit_tpp TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=-11:amt_rifle_vhs_grenade_inherited FPP_Weapon=0: TPP_Character=-4:merc_throw_Montage TPP_Weapon=0:
+Throw_Hostage = StructProperty[1]
+  FPP_Character=-8:amt_hostage_throw_vhs FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Vault = StructProperty[2]
+  FPP_Character=-12:amt_rifle_vhs_vault FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+  FPP_Character=-9:amt_rifle_vhs_dropkick FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/GrenadeLauncher/BP_GrenadeLauncher
+Default__BP_GrenadeLauncher_C.AnimSetClass [-40]
+CUE4Parse.UE4.Objects.UObject.FPackageIndex
+Index -40
+Owner work/assets/CPPFPS/Content/Weapon/GrenadeLauncher/BP_GrenadeLauncher
+ResolvedObject 
+ResolvedObjectNoCache 
+IsNull False
+IsExport False
+IsImport True
+Name None
+Default__BP_GrenadeLauncher_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Idle = -31
+Pose_Additive = -32
+Pose_Inheritance = -29
+Sprint = -30
+Reload = StructProperty[0]
+Reload_Hostage = StructProperty[1]
+  FPP_Character=-20:a_gl_reload_hostage_Montage FPP_Weapon=-25:a_wpn_gl_reload_hostage_Montage TPP_Character=-6:a_soldier_shotgun_reload_Montage TPP_Weapon=0:
+Reload_Hostage_Empty = StructProperty[1]
+  FPP_Character=-20:a_gl_reload_hostage_Montage FPP_Weapon=-25:a_wpn_gl_reload_hostage_Montage TPP_Character=-6:a_soldier_shotgun_reload_Montage TPP_Weapon=0:
+Reload_Cyclic = StructProperty[1]
+  FPP_Character=-21:a_gl_reload_Montage FPP_Weapon=-26:a_wpn_gl_reload_Montage TPP_Character=-6:a_soldier_shotgun_reload_Montage TPP_Weapon=0:
+Reload_Hostage_Cyclic = StructProperty[1]
+  FPP_Character=-20:a_gl_reload_hostage_Montage FPP_Weapon=-25:a_wpn_gl_reload_hostage_Montage TPP_Character=-6:a_soldier_shotgun_reload_Montage TPP_Weapon=0:
+Fire = StructProperty[1]
+  FPP_Character=-16:a_gl_fire_01_Montage FPP_Weapon=-23:a_wpn_gl_fire_01_Montage TPP_Character=0: TPP_Weapon=0:
+Equip = StructProperty[1]
+  FPP_Character=-15:a_gl_equip_Montage FPP_Weapon=0: TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Equip_Hostage = StructProperty[1]
+  FPP_Character=-8:amt_rifle_vhs_equip_dualwield_inherited FPP_Weapon=0: TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=-22:a_gl_unequip_Montage FPP_Weapon=0: TPP_Character=-5:a_soldier_unequip_secondary_Montage TPP_Weapon=0:
+Melee = StructProperty[1]
+  FPP_Character=-19:a_gl_melee_Montage FPP_Weapon=0: TPP_Character=-28:a_player_melee_tpp TPP_Weapon=0:
+Melee_Impact = StructProperty[1]
+  FPP_Character=-18:a_gl_melee_hit_Montage FPP_Weapon=0: TPP_Character=-27:a_player_melee_hit_tpp TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=-9:amt_rifle_vhs_grenade FPP_Weapon=0: TPP_Character=-3:merc_throw_Montage TPP_Weapon=0:
+Throw_Hostage = StructProperty[1]
+  FPP_Character=-7:amt_hostage_throw_vhs FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Vault = StructProperty[1]
+  FPP_Character=-11:amt_rifle_vhs_vault FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/HeavySniper/BP_HeavySniper
+=== work/assets/CPPFPS/Content/Weapon/LMG/BP_LMG
+Default__BP_LMG_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Idle = -30
+Pose_Additive = -31
+Pose_Inheritance = -28
+Sprint = -29
+Reload = StructProperty[1]
+  FPP_Character=-18:a_lmg_reload_Montage FPP_Weapon=-24:a_wpn_lmg_reload_Montage TPP_Character=-3:a_soldier_lmg_reload_Montage TPP_Weapon=-4:a_wpn_soldier_lmg_reload_Montage
+Reload_Empty = StructProperty[1]
+  FPP_Character=-18:a_lmg_reload_Montage FPP_Weapon=-24:a_wpn_lmg_reload_Montage TPP_Character=-3:a_soldier_lmg_reload_Montage TPP_Weapon=-4:a_wpn_soldier_lmg_reload_Montage
+Reload_Hostage = StructProperty[1]
+  FPP_Character=-17:a_lmg_reload_hostage_Montage FPP_Weapon=-23:a_wpn_lmg_reload_hostage_Montage TPP_Character=0: TPP_Weapon=0:
+Reload_Hostage_Empty = StructProperty[1]
+  FPP_Character=-17:a_lmg_reload_hostage_Montage FPP_Weapon=-23:a_wpn_lmg_reload_hostage_Montage TPP_Character=0: TPP_Weapon=0:
+Fire = StructProperty[1]
+  FPP_Character=-11:amt_rifle_vhs_fire FPP_Weapon=0: TPP_Character=-8:a_soldier_vhs_recoil_01_Montage TPP_Weapon=0:
+Equip = StructProperty[1]
+  FPP_Character=-14:a_lmg_equip_Montage FPP_Weapon=-20:a_wpn_lmg_equip_Montage TPP_Character=-6:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=-19:a_lmg_unequip_Montage FPP_Weapon=-25:a_wpn_lmg_unequip_Montage TPP_Character=-7:a_soldier_unequip_secondary_Montage TPP_Weapon=0:
+Melee = StructProperty[1]
+  FPP_Character=-16:a_lmg_melee_Montage FPP_Weapon=-22:a_wpn_lmg_melee_Montage TPP_Character=-27:a_player_melee_tpp TPP_Weapon=0:
+Melee_Impact = StructProperty[1]
+  FPP_Character=-15:a_lmg_melee_hit_Montage FPP_Weapon=-21:a_wpn_lmg_melee_hit_Montage TPP_Character=-26:a_player_melee_hit_tpp TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=-12:amt_rifle_vhs_grenade_inherited FPP_Weapon=0: TPP_Character=-5:merc_throw_Montage TPP_Weapon=0:
+Throw_Hostage = StructProperty[1]
+  FPP_Character=-9:amt_hostage_throw_vhs FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Vault = StructProperty[2]
+  FPP_Character=-13:amt_rifle_vhs_vault FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+  FPP_Character=-10:amt_rifle_vhs_dropkick FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/PhysGun/BP_PhysGun
+Default__BP_PhysGun_C.AnimSetClass [-44]
+CUE4Parse.UE4.Objects.UObject.FPackageIndex
+Index -44
+Owner work/assets/CPPFPS/Content/Weapon/PhysGun/BP_PhysGun
+ResolvedObject 
+ResolvedObjectNoCache 
+IsNull False
+IsExport False
+IsImport True
+Name None
+Default__BP_PhysGun_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Idle = -24
+Pose_Additive = -25
+Pose_Inheritance = -24
+Sprint = -26
+Reload = StructProperty[1]
+  FPP_Character=-18:amt_pistol_mk23_reload FPP_Weapon=-14:amt_weapon_mk23_reload TPP_Character=-3:ReloadPistolMontage TPP_Weapon=-14:amt_weapon_mk23_reload
+Reload_Empty = StructProperty[1]
+  FPP_Character=-19:amt_pistol_mk23_reload_empty FPP_Weapon=-15:amt_weapon_mk23_reload_empty TPP_Character=-3:ReloadPistolMontage TPP_Weapon=-15:amt_weapon_mk23_reload_empty
+Reload_Hostage = StructProperty[1]
+  FPP_Character=-20:amt_pistol_mk23_reload_hostage FPP_Weapon=-16:amt_weapon_mk23_reload_hostage TPP_Character=0: TPP_Weapon=0:
+Reload_Hostage_Empty = StructProperty[1]
+  FPP_Character=-21:amt_pistol_mk23_reload_hostage_empty FPP_Weapon=-17:amt_weapon_mk23_reload_hostage_empty TPP_Character=0: TPP_Weapon=0:
+Reload_Cyclic = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Reload_Hostage_Cyclic = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Fire = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Fire_Hostage = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Equip = StructProperty[1]
+  FPP_Character=-7:a_physgun_equip_Montage FPP_Weapon=0: TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=-13:a_physgun_unequip_Montage FPP_Weapon=0: TPP_Character=-5:a_soldier_unequip_secondary_Montage TPP_Weapon=0:
+Melee = StructProperty[1]
+  FPP_Character=-10:a_physgun_melee FPP_Weapon=0: TPP_Character=-23:a_player_melee_tpp TPP_Weapon=0:
+Melee_Impact = StructProperty[1]
+  FPP_Character=-11:a_physgun_melee_hit FPP_Weapon=0: TPP_Character=-22:a_player_melee_hit_tpp TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=-12:a_physgun_throw_grenade FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Throw_Hostage = StructProperty[1]
+  FPP_Character=-6:amt_hostage_throw_vhs FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Vault = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Inspect = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/Pistol/BP_Pistol
+Default__BP_Pistol_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Idle = -33
+Pose_Additive = -34
+Pose_Inheritance = -33
+Sprint = -35
+Reload = StructProperty[1]
+  FPP_Character=-26:amt_pistol_mk23_reload FPP_Weapon=-12:amt_weapon_mk23_reload TPP_Character=-8:a_soldier_pistol_reload_empty_Montage TPP_Weapon=-9:wpn_soldier_pistol_reload_empty_Montage
+Reload_Empty = StructProperty[1]
+  FPP_Character=-27:amt_pistol_mk23_reload_empty FPP_Weapon=-13:amt_weapon_mk23_reload_empty TPP_Character=-8:a_soldier_pistol_reload_empty_Montage TPP_Weapon=-9:wpn_soldier_pistol_reload_empty_Montage
+Reload_Hostage = StructProperty[1]
+  FPP_Character=-28:amt_pistol_mk23_reload_hostage FPP_Weapon=-14:amt_weapon_mk23_reload_hostage TPP_Character=0: TPP_Weapon=0:
+Reload_Hostage_Empty = StructProperty[1]
+  FPP_Character=-29:amt_pistol_mk23_reload_hostage_empty FPP_Weapon=-15:amt_weapon_mk23_reload_hostage_empty TPP_Character=0: TPP_Weapon=0:
+Fire = StructProperty[2]
+  FPP_Character=-22:amt_pistol_mk23_fire_01 FPP_Weapon=-11:amt_weapon_mk23_recoil TPP_Character=-6:a_soldier_pistol_recoil_01_Montage TPP_Weapon=-11:amt_weapon_mk23_recoil
+  FPP_Character=-23:amt_pistol_mk23_fire_02 FPP_Weapon=-11:amt_weapon_mk23_recoil TPP_Character=-7:a_soldier_pistol_recoil_02_Montage TPP_Weapon=-11:amt_weapon_mk23_recoil
+Equip = StructProperty[1]
+  FPP_Character=-20:amt_pistol_mk23_equip FPP_Weapon=0: TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Equip_Hostage = StructProperty[1]
+  FPP_Character=-21:amt_pistol_mk23_equip_hostage FPP_Weapon=0: TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=-18:amt_mk23_unequip FPP_Weapon=0: TPP_Character=-5:a_soldier_unequip_secondary_Montage TPP_Weapon=0:
+Melee = StructProperty[2]
+  FPP_Character=-25:amt_pistol_mk23_melee FPP_Weapon=0: TPP_Character=-32:a_player_melee_tpp TPP_Weapon=0:
+  FPP_Character=-25:amt_pistol_mk23_melee FPP_Weapon=0: TPP_Character=-32:a_player_melee_tpp TPP_Weapon=0:
+Melee_Impact = StructProperty[2]
+  FPP_Character=-17:a_mk23_melee_hit_Montage FPP_Weapon=0: TPP_Character=-31:a_player_melee_hit_tpp TPP_Weapon=0:
+  FPP_Character=-16:a_mk23_melee_hit_02 FPP_Weapon=0: TPP_Character=-31:a_player_melee_hit_tpp TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=-24:amt_pistol_mk23_grenade FPP_Weapon=0: TPP_Character=-3:merc_throw_Montage TPP_Weapon=0:
+Throw_Hostage = StructProperty[1]
+  FPP_Character=-10:amt_hostage_throw_vhs FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Vault = StructProperty[2]
+  FPP_Character=-30:amt_pistol_mk23_vault FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+  FPP_Character=-19:amt_pistol_mk23_dropkick FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/Pistol/BP_Pistol_NPCShield
+Default__BP_Pistol_NPCShield_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Reload = StructProperty[1]
+  FPP_Character=-5:amt_pistol_mk23_reload FPP_Weapon=-3:amt_weapon_mk23_reload TPP_Character=-1:a_soldier_pistol_shield_reload_Montage TPP_Weapon=-2:a_wpn_soldier_pistol_shield_reload_Montage
+Reload_Empty = StructProperty[1]
+  FPP_Character=-6:amt_pistol_mk23_reload_empty FPP_Weapon=-4:amt_weapon_mk23_reload_empty TPP_Character=-1:a_soldier_pistol_shield_reload_Montage TPP_Weapon=-2:a_wpn_soldier_pistol_shield_reload_Montage
+=== work/assets/CPPFPS/Content/Weapon/PlasmaRifle/BP_PlasmaRifle
+=== work/assets/CPPFPS/Content/Weapon/Revolver/BP_Revolver
+Default__BP_Revolver_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Idle = -47
+Pose_Additive = -48
+Pose_Inheritance = -45
+Sprint = -46
+Reload = StructProperty[1]
+  FPP_Character=-35:a_revolver_reload_Montage FPP_Weapon=-41:a_wpn_revolver_reload_Montage TPP_Character=-37:a_soldier_revolver_reload_Montage TPP_Weapon=-42:a_wpn_soldier_revolver_reload_Montage
+Reload_Empty = StructProperty[1]
+  FPP_Character=-35:a_revolver_reload_Montage FPP_Weapon=-41:a_wpn_revolver_reload_Montage TPP_Character=-37:a_soldier_revolver_reload_Montage TPP_Weapon=-42:a_wpn_soldier_revolver_reload_Montage
+Reload_Hostage = StructProperty[4]
+  FPP_Character=-34:a_revolver_reload_hostage_Montage FPP_Weapon=-40:a_wpn_revolver_reload_hostage_Montage TPP_Character=-37:a_soldier_revolver_reload_Montage TPP_Weapon=0:
+  FPP_Character=-31:a_revolver_reload_hostage_02_Montage FPP_Weapon=-40:a_wpn_revolver_reload_hostage_Montage TPP_Character=-37:a_soldier_revolver_reload_Montage TPP_Weapon=0:
+  FPP_Character=-32:a_revolver_reload_hostage_03_Montage FPP_Weapon=-40:a_wpn_revolver_reload_hostage_Montage TPP_Character=-37:a_soldier_revolver_reload_Montage TPP_Weapon=0:
+  FPP_Character=-33:a_revolver_reload_hostage_04_Montage FPP_Weapon=-40:a_wpn_revolver_reload_hostage_Montage TPP_Character=-37:a_soldier_revolver_reload_Montage TPP_Weapon=0:
+Reload_Hostage_Empty = StructProperty[4]
+  FPP_Character=-34:a_revolver_reload_hostage_Montage FPP_Weapon=-40:a_wpn_revolver_reload_hostage_Montage TPP_Character=-37:a_soldier_revolver_reload_Montage TPP_Weapon=0:
+  FPP_Character=-31:a_revolver_reload_hostage_02_Montage FPP_Weapon=-40:a_wpn_revolver_reload_hostage_Montage TPP_Character=-37:a_soldier_revolver_reload_Montage TPP_Weapon=0:
+  FPP_Character=-32:a_revolver_reload_hostage_03_Montage FPP_Weapon=-40:a_wpn_revolver_reload_hostage_Montage TPP_Character=-37:a_soldier_revolver_reload_Montage TPP_Weapon=0:
+  FPP_Character=-33:a_revolver_reload_hostage_04_Montage FPP_Weapon=-40:a_wpn_revolver_reload_hostage_Montage TPP_Character=-37:a_soldier_revolver_reload_Montage TPP_Weapon=0:
+Fire = StructProperty[4]
+  FPP_Character=-30:a_revolver_recoil_Montage FPP_Weapon=-39:a_wpn_revolver_recoil_Montage TPP_Character=-6:a_soldier_pistol_recoil_01_Montage TPP_Weapon=-39:a_wpn_revolver_recoil_Montage
+  FPP_Character=-27:a_revolver_recoil_02_Montage FPP_Weapon=-39:a_wpn_revolver_recoil_Montage TPP_Character=-7:a_soldier_pistol_recoil_02_Montage TPP_Weapon=-39:a_wpn_revolver_recoil_Montage
+  FPP_Character=-28:a_revolver_recoil_03_Montage FPP_Weapon=-39:a_wpn_revolver_recoil_Montage TPP_Character=-7:a_soldier_pistol_recoil_02_Montage TPP_Weapon=-39:a_wpn_revolver_recoil_Montage
+  FPP_Character=-29:a_revolver_recoil_04_Montage FPP_Weapon=-39:a_wpn_revolver_recoil_Montage TPP_Character=-7:a_soldier_pistol_recoil_02_Montage TPP_Weapon=-39:a_wpn_revolver_recoil_Montage
+Fire_Charged = StructProperty[3]
+  FPP_Character=-21:a_revolver_burst_Montage FPP_Weapon=-38:a_wpn_revolver_burst_Montage TPP_Character=-21:a_revolver_burst_Montage TPP_Weapon=0:
+  FPP_Character=-19:a_revolver_burst_02_Montage FPP_Weapon=-38:a_wpn_revolver_burst_Montage TPP_Character=-21:a_revolver_burst_Montage TPP_Weapon=0:
+  FPP_Character=-20:a_revolver_burst_03_Montage FPP_Weapon=-38:a_wpn_revolver_burst_Montage TPP_Character=-21:a_revolver_burst_Montage TPP_Weapon=0:
+Equip = StructProperty[1]
+  FPP_Character=-23:a_revolver_equip_Montage FPP_Weapon=0: TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Equip_Hostage = StructProperty[1]
+  FPP_Character=-23:a_revolver_equip_Montage FPP_Weapon=0: TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=-15:amt_mk23_unequip_inherited FPP_Weapon=0: TPP_Character=-5:a_soldier_unequip_secondary_Montage TPP_Weapon=0:
+Melee = StructProperty[1]
+  FPP_Character=-26:a_revolver_melee_Montage FPP_Weapon=0: TPP_Character=-44:a_player_melee_tpp TPP_Weapon=0:
+Melee_Impact = StructProperty[2]
+  FPP_Character=-24:a_revolver_melee_hit_01_Montage FPP_Weapon=0: TPP_Character=-43:a_player_melee_hit_tpp TPP_Weapon=0:
+  FPP_Character=-25:a_revolver_melee_hit_02_Montage FPP_Weapon=0: TPP_Character=-43:a_player_melee_hit_tpp TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=-16:amt_pistol_mk23_grenade_inherited FPP_Weapon=0: TPP_Character=-3:merc_throw_Montage TPP_Weapon=0:
+Throw_Hostage = StructProperty[1]
+  FPP_Character=-10:amt_hostage_throw_vhs FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Vault = StructProperty[2]
+  FPP_Character=-36:a_revolver_vault_Montage FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+  FPP_Character=-22:a_revolver_dropkick FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/Shotgun/BP_Shotgun
+Default__BP_Shotgun_C.AnimSetClass [-65]
+CUE4Parse.UE4.Objects.UObject.FPackageIndex
+Index -65
+Owner work/assets/CPPFPS/Content/Weapon/Shotgun/BP_Shotgun
+ResolvedObject 
+ResolvedObjectNoCache 
+IsNull False
+IsExport False
+IsImport True
+Name None
+Default__BP_Shotgun_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Idle = -35
+Pose_Additive = -36
+Pose_Inheritance = -34
+Sprint = -37
+Reload = StructProperty[0]
+Reload_Hostage = StructProperty[1]
+  FPP_Character=-22:amt_shotgun_spas_hostage_reload FPP_Weapon=-30:amt_weapon_spas12_hostage_reload TPP_Character=0: TPP_Weapon=0:
+Reload_Hostage_Empty = StructProperty[1]
+  FPP_Character=-22:amt_shotgun_spas_hostage_reload FPP_Weapon=-30:amt_weapon_spas12_hostage_reload TPP_Character=0: TPP_Weapon=0:
+Reload_Cyclic = StructProperty[1]
+  FPP_Character=-24:amt_shotgun_spas_reload FPP_Weapon=-33:amt_weapon_spas12_reload TPP_Character=-8:a_soldier_shotgun_reload_Montage TPP_Weapon=-10:a_wpn_soldier_shotgun_reload_Montage
+Reload_Hostage_Cyclic = StructProperty[1]
+  FPP_Character=-22:amt_shotgun_spas_hostage_reload FPP_Weapon=-30:amt_weapon_spas12_hostage_reload TPP_Character=-8:a_soldier_shotgun_reload_Montage TPP_Weapon=0:
+Fire = StructProperty[3]
+  FPP_Character=-18:amt_shotgun_spas_fire_01 FPP_Weapon=-32:amt_weapon_spas12_recoil TPP_Character=-6:a_soldier_shotgun_recoil_01_Montage TPP_Weapon=-9:a_wpn_soldier_shotgun_recoil_01_Montage
+  FPP_Character=-19:amt_shotgun_spas_fire_02 FPP_Weapon=-32:amt_weapon_spas12_recoil TPP_Character=-7:a_soldier_shotgun_recoil_02_Montage TPP_Weapon=-9:a_wpn_soldier_shotgun_recoil_01_Montage
+  FPP_Character=-20:amt_shotgun_spas_fire_03 FPP_Weapon=-32:amt_weapon_spas12_recoil TPP_Character=-7:a_soldier_shotgun_recoil_02_Montage TPP_Weapon=-9:a_wpn_soldier_shotgun_recoil_01_Montage
+Fire_Hostage = StructProperty[1]
+  FPP_Character=-21:amt_shotgun_spas_fire_OneHanded FPP_Weapon=-31:amt_weapon_spas12_pump_oneHanded TPP_Character=0: TPP_Weapon=0:
+Equip = StructProperty[1]
+  FPP_Character=-16:amt_shotgun_spas_equip FPP_Weapon=-28:amt_weapon_spas12_equip TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Equip_Hostage = StructProperty[1]
+  FPP_Character=-17:amt_shotgun_spas_equip_hostage FPP_Weapon=-29:amt_weapon_spas12_equip_hostage TPP_Character=-4:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=-25:amt_shotgun_spas_unequip FPP_Weapon=0: TPP_Character=-5:a_soldier_unequip_secondary_Montage TPP_Weapon=0:
+Melee = StructProperty[1]
+  FPP_Character=-23:amt_shotgun_spas_melee FPP_Weapon=0: TPP_Character=-13:a_player_melee_tpp TPP_Weapon=0:
+Melee_Impact = StructProperty[1]
+  FPP_Character=-27:amt_spas12_melee_hit FPP_Weapon=0: TPP_Character=-12:a_player_melee_hit_tpp TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=-14:a_spas12_grenade_Montage FPP_Weapon=0: TPP_Character=-3:merc_throw_Montage TPP_Weapon=0:
+Throw_Hostage = StructProperty[1]
+  FPP_Character=-11:amt_hostage_throw_vhs FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Vault = StructProperty[2]
+  FPP_Character=-26:amt_shotgun_spas_vault FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+  FPP_Character=-15:amt_shotgun_spas_dropkick FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/SMG/BP_SMG
+Default__BP_SMG_C.AnimSetClass [-59]
+CUE4Parse.UE4.Objects.UObject.FPackageIndex
+Index -59
+Owner work/assets/CPPFPS/Content/Weapon/SMG/BP_SMG
+ResolvedObject 
+ResolvedObjectNoCache 
+IsNull False
+IsExport False
+IsImport True
+Name None
+Default__BP_SMG_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Idle = -29
+Pose_Additive = -30
+Pose_Inheritance = -28
+Sprint = -31
+Reload = StructProperty[1]
+  FPP_Character=-26:amt_smg_kriss_reload FPP_Weapon=-19:amt_kriss_weapon_reload TPP_Character=-5:a_soldier_kriss_reload_empty_Montage TPP_Weapon=-6:a_wpn_soldier_kriss_reload_empty_Montage
+Reload_Empty = StructProperty[1]
+  FPP_Character=-27:amt_smg_kriss_reload_empty FPP_Weapon=-20:amt_kriss_weapon_reload_empty TPP_Character=-5:a_soldier_kriss_reload_empty_Montage TPP_Weapon=-6:a_wpn_soldier_kriss_reload_empty_Montage
+Reload_Hostage = StructProperty[1]
+  FPP_Character=-24:amt_smg_kriss_dualWield_reload FPP_Weapon=-18:a_wpn_kriss_dualWield_reload_Montage TPP_Character=0: TPP_Weapon=0:
+Reload_Hostage_Empty = StructProperty[1]
+  FPP_Character=-24:amt_smg_kriss_dualWield_reload FPP_Weapon=-18:a_wpn_kriss_dualWield_reload_Montage TPP_Character=0: TPP_Weapon=0:
+Fire = StructProperty[2]
+  FPP_Character=-12:amt_rifle_vhs_fire FPP_Weapon=0: TPP_Character=-3:a_soldier_kriss_recoil_01_Montage TPP_Weapon=0:
+  FPP_Character=-12:amt_rifle_vhs_fire FPP_Weapon=0: TPP_Character=-4:a_soldier_kriss_recoil_02_Montage TPP_Weapon=0:
+Equip = StructProperty[1]
+  FPP_Character=-21:amt_kriss_equip FPP_Weapon=0: TPP_Character=-8:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Equip_Hostage = StructProperty[1]
+  FPP_Character=-22:amt_kriss_equip_dualwield FPP_Weapon=0: TPP_Character=-8:a_soldier_equip_primary_Montage TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=-23:amt_kriss_unequip FPP_Weapon=0: TPP_Character=-9:a_soldier_unequip_secondary_Montage TPP_Weapon=0:
+Melee = StructProperty[1]
+  FPP_Character=-25:amt_smg_kriss_melee FPP_Weapon=0: TPP_Character=-16:a_player_melee_tpp TPP_Weapon=0:
+Melee_Impact = StructProperty[1]
+  FPP_Character=-17:amt_smg_kriss_melee_hit FPP_Weapon=0: TPP_Character=-15:a_player_melee_hit_tpp TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=-13:amt_rifle_vhs_grenade_inherited FPP_Weapon=0: TPP_Character=-7:merc_throw_Montage TPP_Weapon=0:
+Throw_Hostage = StructProperty[1]
+  FPP_Character=-10:amt_hostage_throw_vhs FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Vault = StructProperty[2]
+  FPP_Character=-14:amt_rifle_vhs_vault FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+  FPP_Character=-11:amt_rifle_vhs_dropkick FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/SMG/BP_SMG_NPCShield
+Default__BP_SMG_NPCShield_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Reload = StructProperty[1]
+  FPP_Character=-5:amt_smg_kriss_reload FPP_Weapon=-3:amt_kriss_weapon_reload TPP_Character=-2:a_soldier_pistol_shield_reload_Montage TPP_Weapon=-1:a_wpn_soldier_kriss_reload_empty_Montage
+Reload_Empty = StructProperty[1]
+  FPP_Character=-6:amt_smg_kriss_reload_empty FPP_Weapon=-4:amt_kriss_weapon_reload_empty TPP_Character=-2:a_soldier_pistol_shield_reload_Montage TPP_Weapon=-1:a_wpn_soldier_kriss_reload_empty_Montage
+=== work/assets/CPPFPS/Content/Weapon/SMG/BP_SMG_PrisonFlashlightExpensive
+=== work/assets/CPPFPS/Content/Weapon/Sword/BP_Sword
+Default__BP_Sword_C.WeaponAnimSet [CUE4Parse.UE4.Assets.Objects.FStructFallback (FStructFallback)]
+CUE4Parse.UE4.Assets.Objects.FScriptStruct
+StructType CUE4Parse.UE4.Assets.Objects.FStructFallback
+Idle = -28
+Pose_Additive = -29
+Pose_Inheritance = -28
+Sprint = -28
+Reload = StructProperty[1]
+  FPP_Character=-10:amt_pistol_mk23_reload FPP_Weapon=-6:amt_weapon_mk23_reload TPP_Character=-1:ReloadPistolMontage TPP_Weapon=-6:amt_weapon_mk23_reload
+Reload_Empty = StructProperty[1]
+  FPP_Character=-11:amt_pistol_mk23_reload_empty FPP_Weapon=-7:amt_weapon_mk23_reload_empty TPP_Character=-1:ReloadPistolMontage TPP_Weapon=-7:amt_weapon_mk23_reload_empty
+Reload_Hostage = StructProperty[1]
+  FPP_Character=-12:amt_pistol_mk23_reload_hostage FPP_Weapon=-8:amt_weapon_mk23_reload_hostage TPP_Character=0: TPP_Weapon=0:
+Reload_Hostage_Empty = StructProperty[1]
+  FPP_Character=-13:amt_pistol_mk23_reload_hostage_empty FPP_Weapon=-9:amt_weapon_mk23_reload_hostage_empty TPP_Character=0: TPP_Weapon=0:
+Reload_Cyclic = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Reload_Hostage_Cyclic = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Fire = StructProperty[2]
+  FPP_Character=-22:a_sword_swing_left_01_Montage FPP_Weapon=0: TPP_Character=-2:a_soldier_sword_attack_left_Montage TPP_Weapon=0:
+  FPP_Character=-24:a_sword_swing_right_01_Montage FPP_Weapon=0: TPP_Character=-3:a_soldier_sword_attack_right_Montage TPP_Weapon=0:
+Fire_Charged = StructProperty[1]
+  FPP_Character=-21:a_sword_stab_Montage FPP_Weapon=0: TPP_Character=-2:a_soldier_sword_attack_left_Montage TPP_Weapon=0:
+Equip = StructProperty[1]
+  FPP_Character=-16:a_sword_equip_Montage FPP_Weapon=0: TPP_Character=-16:a_sword_equip_Montage TPP_Weapon=0:
+Unequip = StructProperty[1]
+  FPP_Character=-26:a_sword_unequip_Montage FPP_Weapon=0: TPP_Character=-5:a_soldier_unequip_secondary_Montage TPP_Weapon=0:
+Melee = StructProperty[1]
+  FPP_Character=-20:a_sword_melee_Montage FPP_Weapon=0: TPP_Character=-20:a_sword_melee_Montage TPP_Weapon=0:
+Melee_Impact = StructProperty[1]
+  FPP_Character=-19:a_sword_melee_hit_Montage FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Throw_Grenade = StructProperty[1]
+  FPP_Character=-17:a_sword_grenade_Montage FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Throw_Hostage = StructProperty[1]
+  FPP_Character=-18:a_sword_hostage_throw_Montage FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Vault = StructProperty[2]
+  FPP_Character=-27:a_sword_vault_Montage FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+  FPP_Character=-15:a_sword_dropkick_Montage FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+Inspect = StructProperty[1]
+  FPP_Character=0: FPP_Weapon=0: TPP_Character=0: TPP_Weapon=0:
+=== work/assets/CPPFPS/Content/Weapon/TmodSpawnGun/BP_SpawnGun
+Default__BP_SpawnGun_C.AnimSetClass [-8]
+CUE4Parse.UE4.Objects.UObject.FPackageIndex
+Index -8
+Owner work/assets/CPPFPS/Content/Weapon/TmodSpawnGun/BP_SpawnGun
+ResolvedObject 
+ResolvedObjectNoCache 
+IsNull False
+IsExport False
+IsImport True
+Name None

@@ -1,0 +1,67 @@
+THIRD-PARTY NOTICES FOR INSPECT
+
+The Windows x64 build uses the following unmodified third-party managed assemblies.
+Their licenses and notices are included under licenses/. The .NET runtime is supplied separately by the user.
+The CUE4Parse upstream NOTICE also credits components outside this package.
+
+CUE4Parse.dll   CUE4Parse 1.2.2.202610   Apache-2.0
+Copyright (c) 2026 FabianFG
+https://www.nuget.org/packages/CUE4Parse/1.2.2.202610
+  licenses/CUE4Parse/LICENSE   https://raw.githubusercontent.com/FabianFG/CUE4Parse/1e3293d4b3ecaf6ef3d73641b9ffe47fa4cf1562/LICENSE
+  licenses/CUE4Parse/NOTICE   https://raw.githubusercontent.com/FabianFG/CUE4Parse/1e3293d4b3ecaf6ef3d73641b9ffe47fa4cf1562/NOTICE
+
+FixedMathSharp.dll   FixedMathSharp 4.0.1   MIT
+Copyright (c) 2024–present David Oravsky (mrdav30)
+https://www.nuget.org/packages/FixedMathSharp/4.0.1
+  licenses/FixedMathSharp/LICENSE   NuGet package
+  licenses/FixedMathSharp/NOTICE   https://raw.githubusercontent.com/mrdav30/FixedMathSharp/f15ca366f8fd1b9db96e54ef38aee7e6d35e1c0e/NOTICE
+  licenses/FixedMathSharp/COPYRIGHT   https://raw.githubusercontent.com/mrdav30/FixedMathSharp/f15ca366f8fd1b9db96e54ef38aee7e6d35e1c0e/COPYRIGHT
+
+Fmod5Sharp.dll   Fmod5Sharp 3.1.0   MIT
+Copyright (c) 2021 Sam Byass
+https://www.nuget.org/packages/Fmod5Sharp/3.1.0
+  licenses/Fmod5Sharp/LICENSE   https://raw.githubusercontent.com/SamboyCoding/Fmod5Sharp/d9df2cbcc1aa478d7de9fcb64f83f7ba49f23258/LICENSE
+
+MemoryPack.Core.dll   MemoryPack.Core 1.21.4   MIT
+Copyright (c) 2022 Cysharp, Inc.
+https://www.nuget.org/packages/MemoryPack.Core/1.21.4
+  licenses/MemoryPack.Core/LICENSE   https://raw.githubusercontent.com/Cysharp/MemoryPack/0f2fe0827907940768293b7bb81b9605a7d8cba8/LICENSE.md
+
+NAudio.Core.dll   NAudio.Core 2.2.1   MIT
+Copyright © 2023 Mark Heath
+https://www.nuget.org/packages/NAudio.Core/2.2.1
+  licenses/NAudio.Core/LICENSE   https://raw.githubusercontent.com/naudio/NAudio/v2.2.1/license.txt
+
+Newtonsoft.Json.dll   Newtonsoft.Json 13.0.4   MIT
+Copyright (c) 2007 James Newton-King
+https://www.nuget.org/packages/Newtonsoft.Json/13.0.4
+  licenses/Newtonsoft.Json/LICENSE   NuGet package
+
+OffiUtils.dll   OffiUtils 3.2.0   MIT
+Copyright (c) 2026 NotOfficer
+https://www.nuget.org/packages/OffiUtils/3.2.0
+  licenses/OffiUtils/LICENSE   https://raw.githubusercontent.com/NotOfficer/Utils/3c6391fac38e2de58eb6bcfa399bba78645bce4f/LICENSE
+
+Serilog.dll   Serilog 4.3.1   Apache-2.0
+Copyright © Serilog Contributors
+https://www.nuget.org/packages/Serilog/4.3.1
+  licenses/Serilog/LICENSE   https://raw.githubusercontent.com/serilog/serilog/5625030e8f8fceca2e3180575aba174751ef7add/LICENSE
+
+SevenZip.dll   LZMA-SDK 22.1.1   MIT
+Copyright (c) 2023 Mihir Mone. Original LZMA SDK by Igor Pavlov.
+https://www.nuget.org/packages/LZMA-SDK/22.1.1
+  licenses/LZMA-SDK/LICENSE   https://raw.githubusercontent.com/monemihir/LZMA-SDK/master/LICENSE
+
+UE4Config.dll   Infrablack.UE4Config 0.7.2.97   MIT
+Patrick Michael Hopf (C) 2020
+https://www.nuget.org/packages/Infrablack.UE4Config/0.7.2.97
+  licenses/Infrablack.UE4Config/LICENSE   https://raw.githubusercontent.com/Wortex17/UE4Config/master/LICENSE
+
+ZstdSharp.dll   ZstdSharp.Port 0.8.8   MIT
+Copyright Oleg Stepanischev 2026
+https://www.nuget.org/packages/ZstdSharp.Port/0.8.8
+  licenses/ZstdSharp.Port/LICENSE   https://raw.githubusercontent.com/oleg-st/ZstdSharp/2cd0c019693bc786a5fe5c3be94e107b24e7267e/LICENSE
+
+Zstandard, underlying algorithm used in the ZstdSharp port
+https://github.com/facebook/zstd/blob/v1.5.7/LICENSE
+  licenses/Zstandard/LICENSE
